@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Back to 2022",
+  "description": "One-click turn off AI-heavy UI in your daily workflow.",
+  "version": "0.1.0",
+  "permissions": [
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.google.com/*",
+    "https://www.google.com.hk/*",
+    "https://www.google.co.jp/*",
+    "https://www.google.co.uk/*",
+    "https://github.com/*",
+    "https://*.notion.so/*",
+    "https://www.notion.so/*",
+    "https://www.office.com/*",
+    "https://www.microsoft365.com/*"
+  ],
+  "action": {
+    "default_title": "Back to 2022",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.google.com/*",
+        "https://www.google.com.hk/*",
+        "https://www.google.co.jp/*",
+        "https://www.google.co.uk/*",
+        "https://github.com/*",
+        "https://*.notion.so/*",
+        "https://www.notion.so/*",
+        "https://www.office.com/*",
+        "https://www.microsoft365.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

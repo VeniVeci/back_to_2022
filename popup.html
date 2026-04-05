@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Back to 2022</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <section class="hero">
+        <p class="eyebrow">Back to 2022</p>
+        <h1>一键关闭 AI</h1>
+        <p class="subtitle">把常用工作流页面暂时调回更安静的状态。</p>
+      </section>
+
+      <section class="panel">
+        <label class="toggle-row" for="global-toggle">
+          <span>
+            <strong>总开关</strong>
+            <small>关闭后，所有站点恢复原样。</small>
+          </span>
+          <input id="global-toggle" type="checkbox">
+        </label>
+
+        <div class="current-site">
+          <span>当前页面</span>
+          <strong id="current-site-label">未识别站点</strong>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="section-title">
+          <strong>站点规则</strong>
+          <small>按需选择你想保持安静的页面。</small>
+        </div>
+
+        <div id="site-list" class="site-list"></div>
+      </section>
+
+      <footer class="footer">
+        <p>首版专注于隐藏 AI 入口与助手按钮，不重排网站结构。</p>
+      </footer>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+  </html>

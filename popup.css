@@ -1,0 +1,162 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f1e7;
+  --paper: rgba(255, 252, 245, 0.92);
+  --ink: #213547;
+  --muted: #6d7681;
+  --line: rgba(33, 53, 71, 0.12);
+  --accent: #c56a3d;
+  --accent-soft: rgba(197, 106, 61, 0.14);
+  --shadow: 0 20px 50px rgba(62, 47, 34, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 360px;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(255, 255, 255, 0.65), transparent 42%),
+    linear-gradient(145deg, #f8f4ea, #efe4d3 70%);
+}
+
+.popup {
+  padding: 18px;
+}
+
+.hero {
+  padding: 18px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-size: 12px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: 28px;
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin: 10px 0 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--muted);
+}
+
+.panel {
+  margin-top: 14px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+}
+
+.toggle-row,
+.site-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.toggle-row strong,
+.section-title strong {
+  display: block;
+  font-size: 15px;
+}
+
+.toggle-row small,
+.section-title small,
+.site-item small,
+.footer p,
+.current-site span {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.current-site {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: var(--accent-soft);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.current-site strong {
+  font-size: 13px;
+}
+
+.section-title {
+  margin-bottom: 12px;
+}
+
+.site-list {
+  display: grid;
+  gap: 10px;
+}
+
+.site-item {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(33, 53, 71, 0.08);
+}
+
+input[type="checkbox"] {
+  width: 44px;
+  height: 24px;
+  appearance: none;
+  border-radius: 999px;
+  background: rgba(33, 53, 71, 0.16);
+  position: relative;
+  cursor: pointer;
+  transition: background 180ms ease;
+}
+
+input[type="checkbox"]::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 2px 6px rgba(33, 53, 71, 0.18);
+  transition: transform 180ms ease;
+}
+
+input[type="checkbox"]:checked {
+  background: var(--accent);
+}
+
+input[type="checkbox"]:checked::after {
+  transform: translateX(20px);
+}
+
+.footer {
+  padding: 10px 4px 0;
+}
+
+.footer p {
+  margin: 0;
+}
